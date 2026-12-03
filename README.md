@@ -20,7 +20,8 @@ No frameworks or build step. Just semantic HTML, modern CSS and about 500 lines 
 - **Case study tooling.** A reading-progress bar, a section index with scrollspy (on wide screens), a keyboard- and swipe-friendly gallery slider, an infinite phone carousel, count-up impact stats, and a lightbox for personas, flows and wireframes.
 - **Pure-CSS device frames.** All phone mockups are drawn in CSS (bezel and Dynamic Island), so screens stay sharp and lightweight.
 - **Accessibility.** Skip link, visible focus states, landmark and heading structure, descriptive alt text, ARIA on interactive components, a focus-returning `<dialog>` lightbox, body text that meets WCAG AA contrast, and full support for `prefers-reduced-motion`.
-- **Performance.** Images were converted to WebP and resized (about 21 MB down to about 2 MB), lazy-loaded, and given explicit dimensions so the layout doesn't jump. Fonts load with `display=swap`.
+- **Performance.** Images were converted to WebP and resized (about 21 MB down to about 2 MB), lazy-loaded, and given explicit dimensions so the layout doesn't jump. Large case-study images use `srcset`/`sizes`, so phones download smaller files while the lightbox still opens the full-resolution original. Fonts are self-hosted WOFF2 files, the two above-the-fold ones preloaded, with `font-display: swap` — no third-party requests.
+- **Idle means idle.** The hero dot grid draws only when something moves: it batches every resting dot into one path, skips settled springs, and stops its animation loop entirely once they come to rest. Infinite CSS animations (carousel, marquee, floating phone) pause while off-screen, and scroll-linked UI uses IntersectionObserver or one cached, rAF-throttled handler instead of layout reads on every scroll event.
 - **Shareability.** Each page has its own Open Graph card and canonical URL, and the home page includes JSON-LD `Person` data.
 
 ## Structure

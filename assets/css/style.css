@@ -3,6 +3,13 @@
    Hand-built with semantic HTML, modern CSS and vanilla JavaScript.
    ========================================================================== */
 
+/* ---------- Fonts (self-hosted: no third-party round trips) ---------- */
+@font-face { font-family: "General Sans"; src: url("../fonts/general-sans-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "General Sans"; src: url("../fonts/general-sans-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "General Sans"; src: url("../fonts/general-sans-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gambetta"; src: url("../fonts/gambetta-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+
 /* ---------- Design tokens ---------- */
 :root {
   --blue: #1877f2;
@@ -443,7 +450,8 @@ strong { color: var(--ink); font-weight: 600; }
 /* infinite phone carousel */
 .carousel { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .carousel__track { display: flex; gap: clamp(16px, 3vw, 32px); width: max-content; animation: carousel 40s linear infinite; padding-block: 12px 24px; }
-.carousel:hover .carousel__track { animation-play-state: paused; }
+.carousel:hover .carousel__track, .carousel.is-offscreen .carousel__track { animation-play-state: paused; }
+.is-offscreen .marquee__star, .cs-header.is-offscreen .phone { animation-play-state: paused; }
 .carousel .phone { width: clamp(150px, 22vw, 230px); flex: none; }
 @keyframes carousel { to { transform: translateX(calc(-50% - clamp(16px, 3vw, 32px) / 2)); } }
 
@@ -548,10 +556,6 @@ strong { color: var(--ink); font-weight: 600; }
 .resume-band .btn--light { background: #fff; color: var(--ink); }
 .resume-band .btn--light:hover { background: var(--blue); color: #fff; }
 
-/* ---------- Page load ---------- */
-body { animation: page-in .6s var(--ease) both; }
-@keyframes page-in { from { opacity: 0; } }
-
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -565,6 +569,5 @@ body { animation: page-in .6s var(--ease) both; }
 @media print {
   .site-header, .to-top, .progress, .toc, .marquee, .slider__arrow, .slider__dots, .dot-grid, .scroll-cue { display: none !important; }
   .reveal { opacity: 1 !important; transform: none !important; }
-  body { animation: none; }
   .cs-header, .about-hero { padding-top: 24px; }
 }

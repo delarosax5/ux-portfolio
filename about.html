@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://delarosax5.github.io/ux-portfolio/assets/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&f[]=gambetta@400,500&display=swap">
+  <link rel="preload" href="assets/fonts/general-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/gambetta-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -47,7 +46,7 @@
       <div class="container grid-12">
         <div class="span-5 reveal">
           <div class="about-photo">
-            <img src="assets/img/about-portrait.webp" width="1600" height="1403" alt="Alejandro De La Rosa smiling while presenting at a wooden podium" fetchpriority="high">
+            <img src="assets/img/about-portrait-800.webp" srcset="assets/img/about-portrait-800.webp 800w, assets/img/about-portrait.webp 1600w" sizes="(min-width: 1180px) 440px, (min-width: 821px) 38vw, calc(100vw - 32px)" width="1600" height="1403" alt="Alejandro De La Rosa smiling while presenting at a wooden podium" fetchpriority="high">
           </div>
         </div>
         <div class="span-7 about-copy">

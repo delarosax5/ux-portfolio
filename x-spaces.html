@@ -14,12 +14,8 @@
   <meta property="og:image" content="https://delarosax5.github.io/ux-portfolio/assets/img/og-xspaces.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&f[]=gambetta@400,500&display=swap">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap">
+  <link rel="preload" href="assets/fonts/general-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/gambetta-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -219,7 +215,7 @@
           <h2 id="persona-title" class="reveal">First Persona</h2>
           <div class="grid-12 persona">
             <div class="span-6 reveal">
-              <button class="zoomable" type="button" aria-label="Enlarge Stephanie persona"><img src="assets/img/xs-stephanie.webp" width="1600" height="1200" alt="Persona card for Stephanie, a 24-year-old social media intern" loading="lazy" decoding="async"></button>
+              <button class="zoomable" type="button" aria-label="Enlarge Stephanie persona"><img src="assets/img/xs-stephanie-800.webp" srcset="assets/img/xs-stephanie-800.webp 800w, assets/img/xs-stephanie.webp 1600w" sizes="(min-width: 1180px) 540px, (min-width: 821px) 46vw, calc(100vw - 32px)" width="1600" height="1200" alt="Persona card for Stephanie, a 24-year-old social media intern" loading="lazy" decoding="async"></button>
             </div>
             <div class="span-6 reveal" style="--d:120ms">
               <h3>Stephanie</h3>
@@ -233,7 +229,7 @@
         <div class="container">
           <h2 id="jtbd-1-title" class="reveal">Stephanie's jobs to be done</h2>
           <figure class="figure reveal">
-            <button class="zoomable" type="button" aria-label="Enlarge Stephanie's jobs to be done"><img src="assets/img/xs-stephanie-jtbd.webp" width="2400" height="1203" alt="Jobs-to-be-done map for Stephanie" loading="lazy" decoding="async"></button>
+            <button class="zoomable" type="button" aria-label="Enlarge Stephanie's jobs to be done"><img src="assets/img/xs-stephanie-jtbd-1200.webp" srcset="assets/img/xs-stephanie-jtbd-1200.webp 1200w, assets/img/xs-stephanie-jtbd.webp 2400w" sizes="(min-width: 1180px) 1120px, calc(100vw - 32px)" width="2400" height="1203" alt="Jobs-to-be-done map for Stephanie" loading="lazy" decoding="async"></button>
           </figure>
         </div>
       </section>
@@ -241,7 +237,7 @@
       <section class="section cs-section" aria-labelledby="benshin-title">
         <div class="container grid-12 persona">
           <div class="span-6 reveal">
-            <button class="zoomable" type="button" aria-label="Enlarge Benshin persona"><img src="assets/img/xs-benshin.webp" width="1600" height="1200" alt="Persona card for Benshin, a 30-year-old media influencer and podcast host" loading="lazy" decoding="async"></button>
+            <button class="zoomable" type="button" aria-label="Enlarge Benshin persona"><img src="assets/img/xs-benshin-800.webp" srcset="assets/img/xs-benshin-800.webp 800w, assets/img/xs-benshin.webp 1600w" sizes="(min-width: 1180px) 540px, (min-width: 821px) 46vw, calc(100vw - 32px)" width="1600" height="1200" alt="Persona card for Benshin, a 30-year-old media influencer and podcast host" loading="lazy" decoding="async"></button>
           </div>
           <div class="span-6 reveal" style="--d:120ms">
             <h3 id="benshin-title">Benshin</h3>
@@ -254,7 +250,7 @@
         <div class="container">
           <h3 id="jtbd-2-title" class="reveal">Benshin's jobs to be done</h3>
           <figure class="figure reveal">
-            <button class="zoomable" type="button" aria-label="Enlarge Benshin's jobs to be done"><img src="assets/img/xs-benshin-jtbd.webp" width="2153" height="1253" alt="Jobs-to-be-done map for Benshin" loading="lazy" decoding="async"></button>
+            <button class="zoomable" type="button" aria-label="Enlarge Benshin's jobs to be done"><img src="assets/img/xs-benshin-jtbd-1200.webp" srcset="assets/img/xs-benshin-jtbd-1200.webp 1200w, assets/img/xs-benshin-jtbd.webp 2153w" sizes="(min-width: 1180px) 1120px, calc(100vw - 32px)" width="2153" height="1253" alt="Jobs-to-be-done map for Benshin" loading="lazy" decoding="async"></button>
           </figure>
         </div>
       </section>
@@ -262,16 +258,16 @@
       <section id="flows" class="section cs-section" data-toc="Flows &amp; testing" aria-label="User flows, sketches and usability testing">
         <div class="container" style="display:grid; gap: clamp(28px, 5vw, 64px)">
           <figure class="figure reveal">
-            <button class="zoomable" type="button" aria-label="Enlarge user flows"><img src="assets/img/xs-user-flows.webp" width="2400" height="689" alt="User flow: from logging in and discovering the new Spaces tab through onboarding, filtering by topic and hashtag, to creating a camera or voice Space" loading="lazy" decoding="async"></button>
+            <button class="zoomable" type="button" aria-label="Enlarge user flows"><img src="assets/img/xs-user-flows-1200.webp" srcset="assets/img/xs-user-flows-1200.webp 1200w, assets/img/xs-user-flows.webp 2400w" sizes="(min-width: 1180px) 1120px, calc(100vw - 32px)" width="2400" height="689" alt="User flow: from logging in and discovering the new Spaces tab through onboarding, filtering by topic and hashtag, to creating a camera or voice Space" loading="lazy" decoding="async"></button>
           </figure>
           <figure class="figure reveal">
-            <button class="zoomable" type="button" aria-label="Enlarge lo-fidelity sketches"><img src="assets/img/xs-lofi-sketches.webp" width="2400" height="773" alt="Lo-fidelity sketches of the sign-in, onboarding and Spaces feed screens" loading="lazy" decoding="async"></button>
+            <button class="zoomable" type="button" aria-label="Enlarge lo-fidelity sketches"><img src="assets/img/xs-lofi-sketches-1200.webp" srcset="assets/img/xs-lofi-sketches-1200.webp 1200w, assets/img/xs-lofi-sketches.webp 2400w" sizes="(min-width: 1180px) 1120px, calc(100vw - 32px)" width="2400" height="773" alt="Lo-fidelity sketches of the sign-in, onboarding and Spaces feed screens" loading="lazy" decoding="async"></button>
           </figure>
           <figure class="figure reveal">
-            <button class="zoomable" type="button" aria-label="Enlarge usability testing task 1"><img src="assets/img/xs-usability-task-1.webp" width="2400" height="1023" alt="Usability testing task 1: How would you create a Twitter Space? Users agreed the process was easy to follow" loading="lazy" decoding="async"></button>
+            <button class="zoomable" type="button" aria-label="Enlarge usability testing task 1"><img src="assets/img/xs-usability-task-1-1200.webp" srcset="assets/img/xs-usability-task-1-1200.webp 1200w, assets/img/xs-usability-task-1.webp 2400w" sizes="(min-width: 1180px) 1120px, calc(100vw - 32px)" width="2400" height="1023" alt="Usability testing task 1: How would you create a Twitter Space? Users agreed the process was easy to follow" loading="lazy" decoding="async"></button>
           </figure>
           <figure class="figure reveal">
-            <button class="zoomable" type="button" aria-label="Enlarge usability testing task 2"><img src="assets/img/xs-usability-task-2.webp" width="2400" height="1106" alt="Usability testing task 2: How would you select a Space to watch or listen to? Users agreed the process was easy" loading="lazy" decoding="async"></button>
+            <button class="zoomable" type="button" aria-label="Enlarge usability testing task 2"><img src="assets/img/xs-usability-task-2-1200.webp" srcset="assets/img/xs-usability-task-2-1200.webp 1200w, assets/img/xs-usability-task-2.webp 2400w" sizes="(min-width: 1180px) 1120px, calc(100vw - 32px)" width="2400" height="1106" alt="Usability testing task 2: How would you select a Space to watch or listen to? Users agreed the process was easy" loading="lazy" decoding="async"></button>
           </figure>
         </div>
       </section>
@@ -280,7 +276,7 @@
         <div class="container">
           <h2 id="wire-title" class="reveal">Mid-Fidelity Wireframes</h2>
           <figure class="figure reveal">
-            <button class="zoomable" type="button" aria-label="Enlarge mid-fidelity wireframes"><img src="assets/img/xs-wireframes.webp" width="2400" height="973" alt="Mid-fidelity wireframes of the redesigned Spaces onboarding and feed" loading="lazy" decoding="async"></button>
+            <button class="zoomable" type="button" aria-label="Enlarge mid-fidelity wireframes"><img src="assets/img/xs-wireframes-1200.webp" srcset="assets/img/xs-wireframes-1200.webp 1200w, assets/img/xs-wireframes.webp 2400w" sizes="(min-width: 1180px) 1120px, calc(100vw - 32px)" width="2400" height="973" alt="Mid-fidelity wireframes of the redesigned Spaces onboarding and feed" loading="lazy" decoding="async"></button>
           </figure>
         </div>
       </section>
