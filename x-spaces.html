@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X (Twitter) Spaces Redesign — UX Case Study · Alejandro De La Rosa</title>
+  <meta name="description" content="A research-led redesign of Twitter Spaces built with customization and privacy in mind: competitive research, personas, user flows, wireframes and hi-fi screens.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://delarosax5.github.io/ux-portfolio/x-spaces.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="X (Twitter) Spaces Redesign — UX Case Study · Alejandro De La Rosa">
+  <meta property="og:description" content="A research-led redesign of Twitter Spaces built with customization and privacy in mind: competitive research, personas, user flows, wireframes and hi-fi screens.">
+  <meta property="og:url" content="https://delarosax5.github.io/ux-portfolio/x-spaces.html">
+  <meta property="og:image" content="https://delarosax5.github.io/ux-portfolio/assets/img/og-xspaces.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&f[]=gambetta@400,500&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <nav class="toc" aria-label="Case study sections"></nav>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="Alejandro De La Rosa, home">
+        <span class="brand__mark" aria-hidden="true">AD</span>
+        <span class="brand__name">Alejandro De La Rosa</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a class="flip" data-text="Home" href="index.html"><span>Home</span></a></li>
+        <li><a class="flip" data-text="About" href="about.html"><span>About</span></a></li>
+        <li><a class="flip" data-text="Resume" href="https://drive.google.com/file/d/13K74fHfxeEpPhoJ-EwqPRYqeg2dX0YlJ/view?usp=drivesdk" target="_blank" rel="noopener"><span>Resume</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li class="mobile-only"><a class="flip" data-text="Contact me" href="mailto:delarosax7@icloud.com"><span>Contact me</span></a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn--cta" href="mailto:delarosax7@icloud.com">Contact me</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <article class="case-study">
+      <header class="cs-header">
+        <div class="container grid-12">
+          <div class="span-8">
+            <a class="breadcrumb reveal" href="index.html#work">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              All case studies
+            </a>
+            <h1 data-split>Twitter (Now X) Spaces</h1>
+            <p class="cs-header__lede reveal" style="--d:300ms">A case study analysis on the Spaces feature on Twitter, with a redesign built with customization and privacy in mind.</p>
+          </div>
+          <div class="span-4 reveal" style="--d:200ms">
+            <div class="phone"><img src="assets/img/xs-hero.webp" width="391" height="852" alt="Redesigned Spaces onboarding screen: Meet the new Twitter Spaces" fetchpriority="high"></div>
+          </div>
+        </div>
+      </header>
+
+      <section id="overview" class="section cs-section" data-toc="Overview" aria-labelledby="overview-title">
+        <div class="container grid-12 align-start">
+          <div class="span-7 reveal">
+            <h2 id="overview-title" class="h3-size">Overview</h2>
+            <p class="measure">I was tasked by Careerist to reimagine a social media feature that was "under-utilized" or loaded with potential for connection and reflection. I chose to research and reimagine Twitter Spaces because of its potential to create audio/visual podcasts on one of the world's largest social media sites.</p>
+          </div>
+          <div class="span-5 reveal" style="--d:120ms">
+            <dl class="facts">
+              <div><dt>Role</dt><dd>Lead UX designer and researcher</dd></div>
+              <div><dt>Team</dt><dd>1 UX designer working alongside Careerist</dd></div>
+              <div><dt>Timeline</dt><dd>Aug-Sept 2023</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem" class="section cs-section" data-toc="Framing the problem" aria-labelledby="problem-title">
+        <div class="container grid-12">
+          <div class="span-8 reveal">
+            <h2 id="problem-title" class="h3-size">Framing The Problem</h2>
+            <ul>
+              <li>Twitter Spaces’ UI clutters up the Home feed.</li>
+              <li>Spaces’ lack of customization features such as a video playback option which is found within social platforms like Instagram, Twitch, YouTube, and Facebook.</li>
+              <li>Spaces’ lack many privacy features. This allows malicious users the ability to mass report and harass hosts and listeners alike.</li>
+              <li>Spaces’ algorithm lacks fine tuning. Due to the lack of machine learning suggestive algorithms in place, users typically are suggested popular Spaces by default, rather than personalized results.</li>
+              <li>Search feature only allows searching for very specific titles. Search for trending topics and hashtags isn’t available to users.</li>
+              <li>Spaces’ UI choices make it difficult for the everyday audience to use and create engagement with the feature.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="competitive" class="section cs-section" data-toc="Competitive research" aria-labelledby="competitive-title">
+        <div class="container">
+          <h2 id="competitive-title" class="reveal">Competitive Research</h2>
+          <div class="grid-12 align-start">
+            <div class="span-6 card reveal">
+              <h3>Threads</h3>
+              <ul>
+                <li>Threads is a social media platform directly under the Instagram brand. Threads shares a text-focused social media approach which is very similar to Twitter’s. Just a few days after it’s release, Threads reached a total of 100 million new users, making it the fastest social media platform to ever reach the milestone.</li>
+                <li><strong>Strengths</strong>: Due to it’s direct connectivity to Instagram, Threads makes creating a new account a seamless process to Instagram users. Threads also features a minimalist user interface and the ability to post text posts, videos, images, and gifs.</li>
+                <li><strong>Weaknesses</strong>: Threads has a half-baked user experience. It lacks the ability to send direct messages, search trending topics, use hashtags, shop, create stories, etc. These are all features that it’s direct competitors already offer. Due to it’s lack of innovation, Threads has lost over 80% of it’s userbase in less than two months after it’s release.</li>
+                <li><strong>Similarities</strong>: Text-focused social media experience.</li>
+              </ul>
+            </div>
+            <div class="span-6 card reveal" style="--d:120ms">
+              <h3>Facebook</h3>
+              <ul>
+                <li>Facebook is one of the largest and most well established social media platforms. Facebook has managed to hold over 1 Billion active users. Facebook has made it’s platform open to appeal to many users.</li>
+                <li><strong>Strengths</strong>: Facebook’s approach has been to offer as many features as possible to appeal to as many users as it can. These include but are not limited to: text based posts, communities, livestreaming, marketplaces, gaming, short form clips, stories, direct messaging, group video calls, etc.</li>
+                <li><strong>Weaknesses</strong>: Facebook’s anti consumer lawsuits and privacy scandals with user data have lead to a large number of it’s userbase to decline. Furthermore, Apple’s “Ask to not track” IOS feature has significantly impacted Facebook’s advertising platform. Facebook’s vast number of features have also arguably led to a cluttered user interface.</li>
+                <li><strong>Similarities</strong>: Text-focused social media experience, key sharing features, similar verification subscription models.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section cs-section" data-toc="Research plan" aria-labelledby="research-title">
+        <div class="container grid-12">
+          <div class="span-8 reveal">
+            <h2 id="research-title" class="h3-size">Research Plan</h2>
+            <p>I created a research test plan that collected user demographics and information to create a viable persona. From there, I asked specific questions to validate my assumptions on problem statements.</p>
+            <p><strong>Sample Questions</strong></p>
+            <ul>
+              <li>Let’s begin with an easy question and we will work up from there. How long do you use Twitter on a daily basis?</li>
+              <li>Please tell me what you mostly spend your time doing while you’re using Twitter?</li>
+              <li>What stands out the most to you as you scroll through your feed?</li>
+              <li>Is there anything that gets in the way as you use Twitter? (while you scroll, comment, view videos, etc)</li>
+              <li>Can you tell me what you think about Twitter's layout/interface? There is no right or wrong answer here, just describe to me your thoughts.</li>
+              <li>Describe to me your experience using Spaces on Twitter. How often do you use this feature?</li>
+              <li>What would make your experience with Spaces more immersive or enjoyable?</li>
+              <li>Let’s shift to another flagship Twitter feature. Can you tell me about your experience using Twitter Search?</li>
+              <li>Are there things you struggle finding when using search? If so tell me what.</li>
+              <li>If something was to be changed, which part of the Twitter experience would you like to see changed the most?</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="insights" class="section cs-section" data-toc="Insights" aria-label="Insights">
+        <div class="container grid-12 align-start">
+          <div class="span-6 card reveal">
+            <h3 class="h4-size">First Insight</h3>
+            <p>All users I interviewed claim to have very little to no engagement with Twitter Spaces. Twitter and more specifically it's owner, Elon Musk, claim that Spaces is one of the flagship features of the platform yet the average user is indifferent to this feature at best. I believe the lack of engagement can be attributed to a multitude of factors. Users feel restrained by the lack of options, poor suggestive algorithm, and lack of feature awareness from Spaces.</p>
+          </div>
+          <div class="span-6 card reveal" style="--d:120ms">
+            <h3 class="h4-size">Second Insight</h3>
+            <p>Users interviewed made comments about Twitter's algorithm. These users have expressed a pattern of engagement-breaking issues due to the poor fine-tuning of Twitter's algorithm. Twitter's algorithm must be addressed and fine-tuned for users on a macro. level to address these user pain points.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cs-section" aria-label="Empathy map">
+        <div class="container">
+          <figure class="figure figure--narrow reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge empathy map"><img src="assets/img/xs-empathy-map.webp" width="736" height="919" alt="Empathy map summarizing what interviewed Twitter users say, think, do and feel" loading="lazy" decoding="async"></button>
+          </figure>
+        </div>
+      </section>
+
+      <section id="hypothesis-1" class="section cs-section" data-toc="First hypothesis" aria-labelledby="h1-title">
+        <div class="container grid-12">
+          <div class="span-8 reveal">
+            <h2 id="h1-title" class="h3-size">First Hypothesis</h2>
+            <p>Twitter Spaces was released to the public in December 2020 (Source: Twitter Blog)</p>
+            <p>despite the platform's 450 million+ monthly active users, the largest Spaces ever has only amounted to a total of 3.2 million users in total (Sources: Noobspace, Twitter blog) This Space session was hosted by Elon Musk himself and included big name politicians, influencers, and media reporters as promotion. Despite this, this Space session only amounted to less than 1% of Twitter's active user base. After performing user interviews and research, I have hypothesized that the primary reasons for low user engagement are due to the following user paint points: lack of customization, poorly implemented user algorithm, and poor brand awareness. I believe these pain points can be addressed by introducing a newly redesigned Spaces tab alongside a new onboarding splash screen and customization features. This will familiarize users with this feature, provide a multitude of customization options, and fine-tune the suggestive algorithm based on users’ interests.</p>
+          </div>
+        </div>
+        <div class="container grid-12 align-start" style="margin-top: clamp(24px, 4vw, 48px)">
+          <div class="span-6 reveal">
+            <h3 class="h4-size">Experiment</h3>
+            <p>I will implement these highlighted answers to the main user pain points gradually and refine them based on their feedback. Studying how users interact with the proposed changes will allow me to obtain a better understanding of how to make iterative implementations to the user experience. By placing the user feedback first, I will gradually address these pain points.</p>
+          </div>
+          <div class="span-6 reveal" style="--d:120ms">
+            <h3 class="h4-size">Evidence</h3>
+            <p>I will implement these highlighted answers to the main user pain points gradually and refine them based on their feedback. Studying how users interact with the proposed changes will allow me to obtain a better understanding of how to make iterative implementations to the user experience. By placing the user feedback first, I will gradually address these pain points.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="hypothesis-2" class="section cs-section" data-toc="Second hypothesis" aria-labelledby="h2-title">
+        <div class="container grid-12">
+          <div class="span-8 reveal">
+            <h2 id="h2-title" class="h3-size">Second Hypothesis</h2>
+            <p>Upon analyzing and synthesizing user research, A pattern of user pain points has become evident. Users feel like their timelines are filled with spam, repeated content, scams, and certain accounts that they do not follow or interact with. This evidently drops user engagement. In fact, all users that reported pain points with the Twitter feed algorithm have a daily average usage of less than 4 hours per day. It is clear that Twitter is lacking in it's algorithmic fine tuning when compared to other social media platforms such as TikTok. I hypothesize that addressing this key pain point will lead to greater user satisfaction and improved engagement.</p>
+          </div>
+        </div>
+        <div class="container grid-12 align-start" style="margin-top: clamp(24px, 4vw, 48px)">
+          <div class="span-6 reveal">
+            <h3>Experiment</h3>
+            <p>I will implement these changes by providing a timeline tab redesign to users. This tab will be called the "following" tab. Like the name implies, this timeline will integrate the user's followed accounts, topics, communities, and hashtags. Users will also be provided with the choice to specifically choose which of these four categories they'd like to be integrated into their feed. An algorithm-based timeline will also be tested with users which will only provide content that is suggested based on the user's interests. The algorithm-based timeline will improve over time using machine learning. Either of these can be selected and disabled by users in the settings.</p>
+          </div>
+          <div class="span-6 reveal" style="--d:120ms">
+            <h3>Evidence</h3>
+            <p>I will implement these changes and create iterations based on user's feedback. If users are satisfied with the proposed timeline algorithm updates, my hypothesis will be validated, and this will lead to better user engagement with the platform while simultaneously improving brand satisfaction.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="decision" class="section cs-section" data-toc="Decision" aria-labelledby="decision-title">
+        <div class="container grid-12">
+          <div class="span-8 reveal">
+            <h2 id="decision-title" class="h3-size">First Hypothesis Decision</h2>
+            <p>I will implement the previously proposed updates to Spaces while simultaneously integrating machine learning algorithms to the Spaces feed which will improve over time based on the user's interests and usage. This harmonizes the key foundations of my two hypotheses above. I will streamline these changes, iterate based on user feedback, and validate my hypothesis through positive user feedback and engagement to these features. By putting the users first and addressing their key pain points, positive changes will be accomplished and brand reception will improve.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="personas" class="section cs-section" data-toc="Personas" aria-labelledby="persona-title">
+        <div class="container">
+          <h2 id="persona-title" class="reveal">First Persona</h2>
+          <div class="grid-12 persona">
+            <div class="span-6 reveal">
+              <button class="zoomable" type="button" aria-label="Enlarge Stephanie persona"><img src="assets/img/xs-stephanie.webp" width="1600" height="1200" alt="Persona card for Stephanie, a 24-year-old social media intern" loading="lazy" decoding="async"></button>
+            </div>
+            <div class="span-6 reveal" style="--d:120ms">
+              <h3>Stephanie</h3>
+              <p>Stephanie is a 24-year-old social media intern for a new start-up company. The company seeks new growth to appease investors so they would like to branch into Twitter. Stephanie is now left with having to figure out how she can expand her company's social media presence on a new platform. She wants to reach organic growth and real engagement. She attempts to create a series of tweets with relevant hashtags to establish the brand, however, she can't seem to reach their core audience. Stephanie attempts to create a Twitter community, but her posts still aren't visible to her target audience.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cs-section" aria-labelledby="jtbd-1-title">
+        <div class="container">
+          <h2 id="jtbd-1-title" class="reveal">Stephanie's jobs to be done</h2>
+          <figure class="figure reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge Stephanie's jobs to be done"><img src="assets/img/xs-stephanie-jtbd.webp" width="2400" height="1203" alt="Jobs-to-be-done map for Stephanie" loading="lazy" decoding="async"></button>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section cs-section" aria-labelledby="benshin-title">
+        <div class="container grid-12 persona">
+          <div class="span-6 reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge Benshin persona"><img src="assets/img/xs-benshin.webp" width="1600" height="1200" alt="Persona card for Benshin, a 30-year-old media influencer and podcast host" loading="lazy" decoding="async"></button>
+          </div>
+          <div class="span-6 reveal" style="--d:120ms">
+            <h3 id="benshin-title">Benshin</h3>
+            <p>Benshin is a 30-year-old media influencer. Benshin owns a Youtube podcast where he invites fitness athletes to speak about their experiences training, maintaining their physiques, and diet tips. Benshin is looking to grow his audience by expanding to different social media sites. He chooses Twitter where he hopes to post shorter clips from his podcast and invite his athlete guest stars to Twitter Spaces where they can create a shorter version of his podcasts for listeners who may not have the time to watch a full episode. Unfortunately, Benshin discovers that Twitter Spaces isn’t recommending his content to like minded audiences nor does it offer flexibility to create short form video podcast content.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cs-section" aria-labelledby="jtbd-2-title">
+        <div class="container">
+          <h3 id="jtbd-2-title" class="reveal">Benshin's jobs to be done</h3>
+          <figure class="figure reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge Benshin's jobs to be done"><img src="assets/img/xs-benshin-jtbd.webp" width="2153" height="1253" alt="Jobs-to-be-done map for Benshin" loading="lazy" decoding="async"></button>
+          </figure>
+        </div>
+      </section>
+
+      <section id="flows" class="section cs-section" data-toc="Flows &amp; testing" aria-label="User flows, sketches and usability testing">
+        <div class="container" style="display:grid; gap: clamp(28px, 5vw, 64px)">
+          <figure class="figure reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge user flows"><img src="assets/img/xs-user-flows.webp" width="2400" height="689" alt="User flow: from logging in and discovering the new Spaces tab through onboarding, filtering by topic and hashtag, to creating a camera or voice Space" loading="lazy" decoding="async"></button>
+          </figure>
+          <figure class="figure reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge lo-fidelity sketches"><img src="assets/img/xs-lofi-sketches.webp" width="2400" height="773" alt="Lo-fidelity sketches of the sign-in, onboarding and Spaces feed screens" loading="lazy" decoding="async"></button>
+          </figure>
+          <figure class="figure reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge usability testing task 1"><img src="assets/img/xs-usability-task-1.webp" width="2400" height="1023" alt="Usability testing task 1: How would you create a Twitter Space? Users agreed the process was easy to follow" loading="lazy" decoding="async"></button>
+          </figure>
+          <figure class="figure reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge usability testing task 2"><img src="assets/img/xs-usability-task-2.webp" width="2400" height="1106" alt="Usability testing task 2: How would you select a Space to watch or listen to? Users agreed the process was easy" loading="lazy" decoding="async"></button>
+          </figure>
+        </div>
+      </section>
+
+      <section id="wireframes" class="section cs-section" data-toc="Wireframes" aria-labelledby="wire-title">
+        <div class="container">
+          <h2 id="wire-title" class="reveal">Mid-Fidelity Wireframes</h2>
+          <figure class="figure reveal">
+            <button class="zoomable" type="button" aria-label="Enlarge mid-fidelity wireframes"><img src="assets/img/xs-wireframes.webp" width="2400" height="973" alt="Mid-fidelity wireframes of the redesigned Spaces onboarding and feed" loading="lazy" decoding="async"></button>
+          </figure>
+        </div>
+      </section>
+
+      <section id="hifi" class="section cs-section" data-toc="High-fidelity" aria-labelledby="onb-title">
+        <div class="container">
+          <h2 id="onb-title" class="reveal">High-Fidelity Onboarding</h2>
+          <div class="phone-grid reveal">
+            <div class="phone"><img src="assets/img/xs-sign-up.webp" width="393" height="852" alt="Sign up screen" loading="lazy" decoding="async"></div>
+            <div class="phone"><img src="assets/img/xs-onboarding-spaces.webp" width="393" height="852" alt="Onboarding: Meet the new Twitter Spaces" loading="lazy" decoding="async"></div>
+            <div class="phone"><img src="assets/img/xs-onboarding-3.webp" width="393" height="852" alt="Onboarding: choose between a voice or video Space" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cs-section" aria-labelledby="explore-title">
+        <div class="container">
+          <h2 id="explore-title" class="reveal">High-Fidelity Spaces Exploration</h2>
+          <div class="phone-grid reveal">
+            <div class="phone"><img src="assets/img/xs-onboarding-2.webp" width="393" height="852" alt="Spaces onboarding highlighting privacy and customization" loading="lazy" decoding="async"></div>
+            <div class="phone"><img src="assets/img/xs-fab.webp" width="393" height="852" alt="Floating action button expanded to create an audio or video Space" loading="lazy" decoding="async"></div>
+            <div class="phone"><img src="assets/img/xs-spaces-for-you.webp" width="393" height="852" alt="Spaces For You feed with personalized live Spaces" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section next-cs" aria-labelledby="next-title">
+        <div class="container">
+          <h2 id="next-title" class="h3-size reveal">Read more of my case studies</h2>
+          <a class="next-cs__card reveal" href="levelup-basketball.html">
+            <div class="project__thumb">
+              <div class="phone"><img src="assets/img/lu-thumb-1.webp" width="745" height="1624" alt="" loading="lazy" decoding="async"></div>
+              <div class="phone"><img src="assets/img/lu-thumb-2.webp" width="744" height="1621" alt="" loading="lazy" decoding="async"></div>
+            </div>
+            <div>
+              <h3><span>LevelUp Basketball</span></h3>
+              <p>Basketball Social Media App with AI-Integration</p>
+              <span class="next-cs__more">Read case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="site-footer__label reveal">Contact me here</p>
+      <a class="footer-email reveal" href="mailto:delarosax7@icloud.com">Delarosax7@icloud.com</a>
+      <div class="footer-actions reveal">
+        <button class="btn btn--ghost" type="button" data-copy="delarosax7@icloud.com">Copy email</button>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/delarosax7" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn--ghost" href="https://drive.google.com/file/d/13K74fHfxeEpPhoJ-EwqPRYqeg2dX0YlJ/view?usp=drivesdk" target="_blank" rel="noopener">Resume<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+      <hr class="reveal-line">
+      <div class="footer-bottom">
+        <ul class="footer-nav">
+          <li><a class="flip" data-text="Home" href="index.html"><span>Home</span></a></li>
+          <li><a class="flip" data-text="About" href="about.html"><span>About</span></a></li>
+        </ul>
+        <p class="footer-meta">© <span data-year>2026</span> Alejandro De La Rosa · Built with HTML, CSS &amp; vanilla JS · <a href="https://github.com/delarosax5/ux-portfolio" target="_blank" rel="noopener">View source</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" pathLength="100"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</body>
+</html>
