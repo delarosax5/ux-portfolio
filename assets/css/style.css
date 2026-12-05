@@ -260,7 +260,21 @@ strong { color: var(--ink); font-weight: 600; }
 }
 .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--blue); }
 
-/* ---------- Project grid ---------- */
+/* ---------- Project cards (standalone demos, not case studies) ---------- */
+.project-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: clamp(24px, 4vw, 48px); max-width: 540px; }
+.project-card__link { display: block; text-decoration: none; color: inherit; border-radius: var(--radius-sm); }
+.project-card__preview {
+  position: relative; border-radius: var(--radius-sm); overflow: hidden; background: var(--surface);
+  transition: box-shadow .4s var(--ease), transform .5s var(--ease-out-expo);
+}
+.project-card__preview img { width: 100%; display: block; transition: transform .6s var(--ease-out-expo); }
+.project-card__link:hover .project-card__preview { box-shadow: 0 30px 60px -30px rgba(10,10,10,.35); }
+.project-card__link:hover .project-card__preview img { transform: scale(1.03); }
+.project-card__link:hover .project__cta, .project-card__link:focus-visible .project__cta { opacity: 1; transform: none; }
+.project-card__body { text-align: center; padding: 24px 12px 0; }
+.project-card__link:hover .project__title span { background-size: 100% 2px; }
+
+/* ---------- Case-study project grid ---------- */
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 48px); }
 @media (max-width: 760px) { .projects { grid-template-columns: 1fr; } }
 .project { position: relative; }
